@@ -1,0 +1,7 @@
+7) Обновление пароля и username для аккаунта
+
+
+UPDATE UserTable
+SET password = 'new_secure_pass', username = 'alex_new'
+WHERE id = 1;
+

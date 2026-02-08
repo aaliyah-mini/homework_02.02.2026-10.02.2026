@@ -1,0 +1,3 @@
+5) Удаление игры по ID
+
+DELETE FROM UserLibrary WHERE id = 1;

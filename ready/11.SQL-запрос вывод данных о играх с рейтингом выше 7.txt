@@ -1,0 +1,13 @@
+11) Вывод игр с рейтингом > 7
+
+
+SELECT 
+    UserLibrary.id,
+    UserTable.full_name AS user_name,
+    UserLibrary.gameTitle,
+    UserLibrary.rating
+FROM UserLibrary
+JOIN UserTable ON UserLibrary.user_id = UserTable.id
+WHERE UserLibrary.rating > 7
+ORDER BY UserLibrary.rating DESC;  -- DESC – то есть по убыванию
+

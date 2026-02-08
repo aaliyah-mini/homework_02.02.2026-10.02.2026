@@ -1,0 +1,25 @@
+3) Заполнение таблицы UserTable (по 10 записей)
+
+-- Вставка в UserTable
+
+INSERT INTO UserTable (username, login, password, email, phone_number, gender, age, birth_date, usercountry, full_name) VALUES ('alex_king', 'alexk', 'pwd123', 'alex@mail.com', '+79011111111', 'M', 28, '1995-04-12', 'Russia', 'Александров Кирилл');
+
+INSERT INTO UserTable (username, login, password, email, phone_number, gender, age, birth_date, usercountry, full_name) VALUES  ('anna_star', 'annas', 'pwd456', 'anna@mail.com', '+79022222222', 'F', 24, '1999-08-23', 'Germany', 'Шмидт Анна');
+
+INSERT INTO UserTable (username, login, password, email, phone_number, gender, age, birth_date, usercountry, full_name) VALUES ('bob_rock', 'bobr', 'pwd789', 'bob@mail.com', '+14155551234', 'M', 31, '1992-11-05', 'USA', 'Робертсон Боб');
+
+INSERT INTO UserTable (username, login, password, email, phone_number, gender, age, birth_date, usercountry, full_name) VALUES ('clara_sun', 'claras', 'pwd000', 'clara@mail.com', '+447700999111', 'F', 26, '1997-03-17', 'UK', 'Кларк Клара');
+
+INSERT INTO UserTable (username, login, password, email, phone_number, gender, age, birth_date, usercountry, full_name) VALUES ('dima_fox', 'dimaf', 'pwdabc', 'dima@mail.com', '+79033333333', 'M', 29, '1994-06-30', 'Russia', 'Фомин Дмитрий');
+
+INSERT INTO UserTable (username, login, password, email, phone_number, gender, age, birth_date, usercountry, full_name) VALUES ('emma_wave', 'emmaw', 'pwddef', 'emma@mail.com', '+33612345678', 'F', 22, '2001-09-14', 'France', 'Дюбуа Эмма');
+
+INSERT INTO UserTable (username, login, password, email, phone_number, gender, age, birth_date, usercountry, full_name) VALUES ('frank_ice', 'franki', 'pwdghi', 'frank@mail.com', '+16475559876', 'M', 33, '1990-01-25', 'Canada', 'Уилсон Фрэнк');
+
+INSERT INTO UserTable (username, login, password, email, phone_number, gender, age, birth_date, usercountry, full_name) VALUES ('gala_moon', 'galam', 'pwdjkl', 'gala@mail.com', '+79044444444', 'F', 27, '1996-07-08', 'Russia', 'Галкина Галина');
+
+INSERT INTO UserTable (username, login, password, email, phone_number, gender, age, birth_date, usercountry, full_name) VALUES ('henry_fire', 'henryf', 'pwdmno', 'henry@mail.com', '+61299991234', 'M', 30, '1993-12-02', 'Australia', 'Тейлор Генри');
+
+INSERT INTO UserTable (username, login, password, email, phone_number, gender, age, birth_date, usercountry, full_name) VALUES ('ira_sky', 'iras', 'pwdpqr', 'ira@mail.com', '+79055555555', 'F', 25, '1998-05-21', 'Russia', 'Иванова Ирина');
+
+

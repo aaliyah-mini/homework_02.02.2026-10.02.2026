@@ -1,0 +1,15 @@
+2) Создание таблицы UserLibrary
+
+-- Таблица библиотеки игр
+CREATE TABLE UserLibrary (
+    id SERIAL PRIMARY KEY,
+    user_id INT NOT NULL,
+    gameTitle VARCHAR(100) NOT NULL,
+    gameDevelopment VARCHAR(100),
+    purchaseDate DATE NOT NULL,
+    rating DECIMAL(2,1) CHECK (rating BETWEEN 0 AND 10),
+
+    -- Внешний ключ с каскадным удалением
+    CONSTRAINT fk_user_library_user FOREIGN KEY (user_id) REFERENCES UserTable(id) ON DELETE CASCADE
+);
+

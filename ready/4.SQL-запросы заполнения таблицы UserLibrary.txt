@@ -1,0 +1,33 @@
+4) Заполнение таблицы UserLibrary (по 10 записей)
+
+-- Вставка в UserLibrary
+
+INSERT INTO UserLibrary (user_id, gameTitle, gameDevelopment, purchaseDate, rating)
+VALUES (1, 'The Witcher 3', 'CD Projekt Red', '2020-05-10', 9.5);
+
+INSERT INTO UserLibrary (user_id, gameTitle, gameDevelopment, purchaseDate, rating)
+VALUES (2, 'Cyberpunk 2077', 'CD Projekt Red', '2021-01-15', 7.8);
+
+INSERT INTO UserLibrary (user_id, gameTitle, gameDevelopment, purchaseDate, rating)
+VALUES (3, 'Red Dead Redemption 2', 'Rockstar Games', '2019-11-22', 9.7);
+
+INSERT INTO UserLibrary (user_id, gameTitle, gameDevelopment, purchaseDate, rating)
+VALUES (4, 'God of War', 'Santa Monica Studio', '2018-04-20', 9.9);
+
+INSERT INTO UserLibrary (user_id, gameTitle, gameDevelopment, purchaseDate, rating)
+VALUES (5, 'Horizon Zero Dawn', 'Guerrilla Games', '2022-03-18', 8.9);
+
+INSERT INTO UserLibrary (user_id, gameTitle, gameDevelopment, purchaseDate, rating)
+VALUES (6, 'Sekiro: Shadows Die Twice', 'FromSoftware', '2019-03-22', 9.6);
+
+INSERT INTO UserLibrary (user_id, gameTitle, gameDevelopment, purchaseDate, rating)
+VALUES (7, 'Resident Evil Village', 'Capcom', '2021-05-07', 8.5);
+
+INSERT INTO UserLibrary (user_id, gameTitle, gameDevelopment, purchaseDate, rating)
+VALUES (8, 'Minecraft', 'Mojang', '2015-11-18', 9.0);
+
+INSERT INTO UserLibrary (user_id, gameTitle, gameDevelopment, purchaseDate, rating)
+VALUES (9, 'Elden Ring', 'FromSoftware', '2022-02-25', 9.8);
+
+INSERT INTO UserLibrary (user_id, gameTitle, gameDevelopment, purchaseDate, rating)
+VALUES (10, 'Dark Souls III', 'FromSoftware', '2016-04-12', 9.2);
